@@ -1,0 +1,38 @@
+{
+  "parent": "madness:slay/slay_final",
+  "criteria": {
+    "ia": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "madness:entity303"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.madness.end_content.desc"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "item": "minecraft:end_crystal"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.madness.end_content.title"
+    }
+  },
+  "requirements": [
+    [
+      "ia"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

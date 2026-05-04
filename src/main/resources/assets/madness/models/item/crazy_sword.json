@@ -1,0 +1,6 @@
+{
+	"parent" : "madness:item/handheld_big",
+	"textures" : {
+		"layer0" : "madness:item/crazy_sword"
+	}
+}

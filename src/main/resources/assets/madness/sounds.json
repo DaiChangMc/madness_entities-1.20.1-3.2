@@ -1,0 +1,489 @@
+{
+  "entity.knight.hurt": {
+    "sounds": [
+      "madness:crazy_knight/knight_hurt",
+      "madness:crazy_knight/knight_hurt1",
+      "madness:crazy_knight/knight_hurt2"
+    ],
+    "subtitle": "subtitles.knight_hurt"
+  },
+  "entity.crazy_ghast.hurt": {
+    "sounds": [
+      "madness:ghast/scream1",
+      "madness:ghast/scream2",
+      "madness:ghast/scream3"
+    ],
+    "subtitle": "subtitles.ghast_hurt"
+  },
+  "entity.galactic_destruction": {
+    "sounds": [
+      "madness:galactic_destruction"
+    ],
+    "subtitle": "subtitles.ghast_hurt"
+  },
+  "entity.avator.pre_beam": {
+    "sounds": [
+      "madness:avator/nether_avator_pre_beam"
+    ],
+    "subtitle": "subtitles.terrible"
+  },
+  "entity.avator.rain": {
+    "sounds": [
+      "madness:avator/nether_avator_rain"
+    ],
+    "subtitle": "subtitles.terrible"
+  },
+  "entity.avator.skull": {
+    "sounds": [
+      "madness:avator/nether_avator_skull"
+    ],
+    "subtitle": "subtitles.terrible"
+  },
+  "entity.avator.scream": {
+    "sounds": [
+      "madness:avator/nether_avator_scream"
+    ],
+    "subtitle": "subtitles.terrible"
+  },
+
+  "entity.avator.beam": {
+    "sounds": [
+      "madness:avator/nether_avator_beam"
+    ],
+    "subtitle": "subtitles.terrible"
+  },
+  "entity.avator.ambient": {
+    "sounds": [
+      "madness:avator/nether_avator_bgm"
+    ],
+    "subtitle": "subtitles.terrible"
+  },
+  "entity.avator.hurt": {
+    "sounds": [
+      "madness:avator/nether_avator_hurt"
+    ],
+    "subtitle": "subtitles.terrible"
+  },
+  "entity.avator.stare": {
+    "sounds": [
+      "madness:avator/nether_avator_stare",
+      "madness:avator/nether_avator_stare2"
+    ],
+    "subtitle": "subtitles.terrible"
+  },
+  "entity.avator.spawn": {
+    "sounds": [
+      "madness:avator/nether_avator_spawn"
+    ],
+    "subtitle": "subtitles.terrible"
+  },
+
+  "entity.prototype.laugh": {
+    "sounds": [
+      "madness:prototype/proto_laugh"
+    ],
+    "subtitle": "subtitles.strange_things"
+  },
+  "entity.blackhole": {
+    "sounds": [
+      "madness:blackhole"
+    ],
+    "subtitle": "subtitles.strange_things"
+  },
+  "entity.prototype.stick": {
+    "sounds": [
+      "madness:stick_body"
+    ],
+    "subtitle": "subtitles.strange_things"
+  },
+  "entity.prototype.ground_slam": {
+    "sounds": [
+      "madness:ground_slam"
+    ],
+    "subtitle": "subtitles.strange_things"
+  },
+
+
+  "entity.prototype.attack": {
+    "sounds": [
+      "madness:prototype/proto_jumpscare"
+    ],
+    "subtitle": "subtitles.strange_things"
+  },
+
+
+  "entity.prototype.step": {
+    "sounds": [
+      "madness:prototype/proto_step"
+    ],
+    "subtitle": "subtitles.strange_things"
+  },
+  "entity.prototype.ambient": {
+    "sounds": [
+      "madness:prototype/proto_ambient1",
+      "madness:prototype/proto_ambient2"
+    ],
+    "subtitle": "subtitles.strange_things"
+  },
+
+  "entity.crazy_boss.land": {
+    "sounds": [
+      "madness:crazy_boss/crazy_boss_land"
+    ],
+    "subtitle": "subtitles.strange_things"
+  },
+  "entity.crazy_boss.slash": {
+    "sounds": [
+      "madness:crazy_boss/crazy_boss_slash"
+    ],
+    "subtitle": "subtitles.strange_things"
+  },
+  "entity.crazy_boss.hit": {
+    "sounds": [
+      "madness:crazy_boss/crazy_boss_hit"
+    ],
+    "subtitle": "subtitles.strange_things"
+  },
+  "entity.crazy_boss.idle": {
+    "sounds": [
+      "madness:crazy_boss/crazy_boss_idle"
+    ],
+    "subtitle": "subtitles.strange_things"
+  },
+
+  "entity.planet.teleport": {
+    "sounds": [
+      "madness:crazy/planet_teleport"
+    ],
+    "subtitle": "subtitles.strange_things"
+  },
+  "entity.planet.dash.0": {
+    "sounds": [
+      "madness:crazy/planet_dash_0"
+    ],
+    "subtitle": "subtitles.strange_things"
+  },
+  "entity.planet.dash.1": {
+    "sounds": [
+      "madness:crazy/planet_dash_1"
+    ],
+    "subtitle": "subtitles.strange_things"
+  },
+  "entity.crazy.spawn": {
+    "sounds": [
+      "madness:crazy/spawn"
+    ],
+    "subtitle": "subtitles.strange_things"
+  },
+  "entity.crazy.bomb": {
+    "sounds": [
+      "madness:crazy/bomb"
+    ],
+    "subtitle": "subtitles.strange_things"
+  },
+  "entity.planet.beam": {
+    "sounds": [
+      "madness:crazy/beam_charge"
+    ],
+    "subtitle": "subtitles.strange_things"
+  },
+  "entity.planet.spawn": {
+    "sounds": [
+      "madness:crazy/madness_spawn"
+    ],
+    "subtitle": "subtitles.strange_things"
+  },
+  "entity.crazy.idle": {
+    "sounds": [
+      "madness:crazy/idle",
+      "madness:crazy/idle2"
+    ],
+    "subtitle": "subtitles.strange_things"
+  },
+
+  "entity.gorilla.finish": {
+    "sounds": [
+      "madness:finish"
+    ],
+    "subtitle": "subtitles.over_death"
+  },
+  "entity.over.death": {
+    "sounds": [
+      "madness:overpowered/over_death"
+    ],
+    "subtitle": "subtitles.over_death"
+  },
+  "entity.notch.sword": {
+    "sounds": [
+      "madness:notch/sword_attack"
+    ],
+    "subtitle": "subtitles.notch_sword"
+  },
+  "true_end": {
+    "sounds": [
+      "madness:true_end/credits"
+    ],
+    "subtitle": "subtitles.true_end"
+  },
+  "entity.hornet.fly": {
+    "sounds": [
+      "madness:hornet/hornet_fly"
+    ],
+    "subtitle": "subtitles.hornet_fly"
+  },
+  "thunder": {
+    "sounds": [
+      "madness:thunder/thunder1",
+      "madness:thunder/thunder2"
+    ],
+    "subtitle": "subtitles.thunder"
+  },
+  "entity.malak.breath": {
+    "sounds": [
+      "madness:malak/malak_breathing"
+    ],
+    "subtitle": "subtitles.crystal_demon"
+  },
+  "entity.malak.laugh": {
+    "sounds": [
+      "madness:malak/malak_laugh"
+    ],
+    "subtitle": "subtitles.crystal_demon"
+  },
+  "entity.crystal.collect": {
+    "sounds": [
+      "madness:watcher/crystal_collect"
+    ],
+    "subtitle": "subtitles.crystal_collect"
+  },
+  "entity.crystal.streak1": {
+    "sounds": [
+      "madness:watcher/shard_streak_1"
+    ],
+    "subtitle": "subtitles.shard_streak_1"
+  },
+  "entity.crystal.streak2": {
+    "sounds": [
+      "madness:watcher/shard_streak_2"
+    ],
+    "subtitle": "subtitles.shard_streak_2"
+  },
+  "entity.crystal.streak3": {
+    "sounds": [
+      "madness:watcher/shard_streak_3"
+    ],
+    "subtitle": "subtitles.shard_streak_3"
+  },
+  "entity.crystal.streak4": {
+    "sounds": [
+      "madness:watcher/shard_streak_4"
+    ],
+    "subtitle": "subtitles.shard_streak_4"
+  },
+  "entity.crystal.streak5": {
+    "sounds": [
+      "madness:watcher/shard_streak_5"
+    ],
+    "subtitle": "subtitles.shard_streak_5"
+  },
+  "entity.watcher.attack": {
+    "sounds": [
+      "madness:watcher/watcher_attack"
+    ],
+    "subtitle": "subtitles.watcher_attack"
+  },
+  "entity.watcher.attack.hit": {
+    "sounds": [
+      "madness:watcher/watcher_attack_hit1",
+      "madness:watcher/watcher_attack_hit2"
+    ],
+    "subtitle": "subtitles.watcher_attack"
+  },
+  "entity.watcher.found": {
+    "sounds": [
+      "madness:watcher/watcher_found"
+    ],
+    "subtitle": "subtitles.watcher_found"
+  },
+  "entity.watcher.idle": {
+    "sounds": [
+      "madness:watcher/watcher_idle1",
+      "madness:watcher/watcher_idle2",
+      "madness:watcher/watcher_idle3"
+    ],
+    "subtitle": "subtitles.watcher_idle"
+  },
+  "entity.teddy.idle": {
+    "sounds": [
+      "madness:teddy/teddy_voice1",
+      "madness:teddy/teddy_voice2",
+      "madness:teddy/teddy_voice3",
+      "madness:teddy/teddy_voice4",
+      "madness:teddy/teddy_voice5",
+      "madness:teddy/teddy_voice6",
+      "madness:teddy/teddy_voice7",
+      "madness:teddy/teddy_voice8",
+      "madness:teddy/teddy_voice9",
+      "madness:teddy/teddy_voice10",
+      "madness:teddy/teddy_voice11",
+      "madness:teddy/teddy_voice12",
+      "madness:teddy/teddy_voice13",
+      "madness:teddy/teddy_voice14",
+      "madness:teddy/teddy_voice15",
+      "madness:teddy/teddy_voice16"
+    ],
+    "subtitle": "subtitles.teddy_idle"
+  },
+  "entity.teddy.search": {
+    "sounds": [
+      "madness:teddy/teddy_search1",
+      "madness:teddy/teddy_search2",
+      "madness:teddy/teddy_search3",
+      "madness:teddy/teddy_search4",
+      "madness:teddy/teddy_search5",
+      "madness:teddy/teddy_search6"
+    ],
+    "subtitle": "subtitles.teddy_idle"
+  },
+  "entity.teddy_boss.idle": {
+    "sounds": [
+      "madness:teddy/teddy_boss_voice1",
+      "madness:teddy/teddy_boss_voice2",
+      "madness:teddy/teddy_boss_voice3",
+      "madness:teddy/teddy_boss_voice4",
+      "madness:teddy/teddy_boss_voice5",
+      "madness:teddy/teddy_boss_voice6"
+    ],
+    "subtitle": "subtitles.teddy_idle"
+  },
+  "entity.teddy_boss.attack": {
+    "sounds": [
+      "madness:teddy/teddy_boss_attack1",
+      "madness:teddy/teddy_boss_attack2",
+      "madness:teddy/teddy_boss_attack3",
+      "madness:teddy/teddy_boss_attack4",
+      "madness:teddy/teddy_boss_attack5",
+      "madness:teddy/teddy_boss_attack6"
+    ],
+    "subtitle": "subtitles.teddy_idle"
+  },
+  "entity.teddy_boss.defeat": {
+    "sounds": [
+      "madness:teddy/teddy_boss_defeat"
+    ],
+    "subtitle": "subtitles.teddy_idle"
+  },
+  "entity.teddy.boom": {
+    "sounds": [
+      "madness:teddy/teddy_boom"
+    ],
+    "subtitle": "subtitles.teddy_idle"
+  },
+  "entity.teddy_boss.defeat2": {
+    "sounds": [
+      "madness:teddy/teddy_boss_defeat2"
+    ],
+    "subtitle": "subtitles.teddy_idle"
+  },
+  "entity.teddy_boss.defeat3": {
+    "sounds": [
+      "madness:teddy/teddy_boss_defeat3"
+    ],
+    "subtitle": "subtitles.teddy_idle"
+  },
+  "entity.teddy.attack": {
+    "sounds": [
+      "madness:teddy/teddy_search2"
+    ],
+    "subtitle": "subtitles.teddy_idle"
+  },
+  "entity.watcher.laugh": {
+    "sounds": [
+      "madness:watcher/watcher_laugh1",
+      "madness:watcher/watcher_laugh2",
+      "madness:watcher/watcher_laugh3",
+      "madness:watcher/watcher_laugh4"
+    ],
+    "subtitle": "subtitles.watcher_laugh"
+  },
+  "entity.teddy.bgm": {
+    "sounds": [
+      "madness:teddy/what_lies_beneath"
+    ],
+    "subtitle": "subtitles.teddy_bgm"
+  },
+  "entity.teddy.bgm2": {
+    "sounds": [
+      "madness:teddy/uninvited_guest"
+    ],
+    "subtitle": "subtitles.teddy_c_bgm"
+  },
+  "entity.teddy.bgm3": {
+    "sounds": [
+      "madness:teddy/deliverance"
+    ],
+    "subtitle": "subtitles.teddy_esc_bgm"
+  },
+  "entity.teddy.bgm4": {
+    "sounds": [
+      "madness:teddy/deliverance2"
+    ],
+    "subtitle": "subtitles.teddy_esc_bgm"
+  },
+  "entity.teddy_boss.bgm": {
+    "sounds": [
+      "madness:teddy/maternal_instinct"
+    ],
+    "subtitle": "subtitles.teddy_boss_bgm"
+  },
+  "entity.watcher.bgm": {
+    "sounds": [
+      "madness:watcher/the_golden_rule"
+    ],
+    "subtitle": "subtitles.watcher_bgm"
+  },
+  "entity.watcher.bgm2": {
+    "sounds": [
+      "madness:watcher/mind_your_monors"
+    ],
+    "subtitle": "subtitles.watcher_bgm2"
+  },
+  "event.ring_altar.need": {
+    "sounds": [
+      "madness:event/ring_altar_need_all"
+    ],
+    "subtitle": "subtitles.need"
+  },
+  "event.enemy.warning": {
+    "sounds": [
+      "madness:event/warning"
+    ],
+    "subtitle": "subtitles.warning"
+  },
+  "event.enemy.boost": {
+    "sounds": [
+      "madness:event/boost"
+    ],
+    "subtitle": "subtitles.boost"
+  },
+  "event.enemy.stun": {
+    "sounds": [
+      "madness:event/stun"
+    ],
+    "subtitle": "subtitles.stun"
+  },
+  "event.enemy.telepathy": {
+    "sounds": [
+      "madness:event/telepathy"
+    ],
+    "subtitle": "subtitles.telepathy"
+  },
+  "tool.breakable": {
+    "sounds": [
+      "madness:tool/breakable"
+    ],
+    "subtitle": "subtitles.breakable"
+  }
+
+
+}

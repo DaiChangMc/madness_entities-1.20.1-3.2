@@ -1,0 +1,39 @@
+
+{
+  "parent": "madness:better_diamond",
+  "criteria": {
+    "ia": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "madness:upper_diamond"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.madness.upper_diamond.desc"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "madness:upper_diamond"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.madness.upper_diamond.title"
+    }
+  },
+  "requirements": [
+    [
+      "ia"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

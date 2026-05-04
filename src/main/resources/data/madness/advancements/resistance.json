@@ -1,0 +1,38 @@
+{
+  "parent": "madness:better_diamond",
+  "criteria": {
+    "ia": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "madness:resistance"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.madness.resistance.desc"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "madness:resistance"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.madness.resistance.title"
+    }
+  },
+  "requirements": [
+    [
+      "ia"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

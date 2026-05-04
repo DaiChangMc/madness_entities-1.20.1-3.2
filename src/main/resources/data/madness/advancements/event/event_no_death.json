@@ -1,0 +1,21 @@
+{
+    "display": {
+        "icon": {
+            "item": "madness:golden_report"
+        },
+        "title": {
+            "translate": "advancements.madness.event_no_death.title"
+        },
+        "description": {
+            "translate": "advancements.madness.event_no_death.desc"
+        },
+        "frame": "challenge"
+    },
+
+    "parent": "madness:root",
+    "criteria": {
+        "place_cloud_sapling": {
+            "trigger": "event_no_death"
+        }
+    }
+}

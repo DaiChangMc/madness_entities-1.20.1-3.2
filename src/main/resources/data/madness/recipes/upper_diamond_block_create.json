@@ -1,0 +1,18 @@
+{
+  "group": "madness.golden_block",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "R"
+
+
+  ],
+  "key": {
+	"R": {
+		"item": "madness:upper_diamond_block"
+    }
+  },
+  "result": {
+    "item": "madness:upper_diamond",
+    "count": 9
+  }
+}

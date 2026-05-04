@@ -1,0 +1,24 @@
+{
+"display": {
+"icon": {
+"item": "minecraft:planks"
+},
+"title": {
+"translate": "advancements.madness.slayer_hornet.title"
+},
+"description": {
+"translate": "advancements.madness.slay_hornet.desc"
+}
+},
+"parent": "madness:become_fighter",
+"criteria": {
+"acidcreeper": {
+"trigger": "minecraft:player_killed_entity",
+"conditions": {
+"entity": {
+"type": "madness:hornet"
+}
+}
+}
+}
+}

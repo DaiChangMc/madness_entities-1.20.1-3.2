@@ -1,0 +1,24 @@
+{
+"display": {
+"icon": {
+"item": "minecraft:planks"
+},
+"title": {
+"translate": "advancements.madness.slayer_hornet_nest.title"
+},
+"description": {
+"translate": "advancements.madness.slay_hornet_nest.desc"
+}
+},
+"parent": "madness:slay/slay_hornet",
+"criteria": {
+"acidcreeper": {
+"trigger": "minecraft:player_killed_entity",
+"conditions": {
+"entity": {
+"type": "madness:hornet_nest"
+}
+}
+}
+}
+}

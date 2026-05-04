@@ -1,0 +1,20 @@
+{
+    "display": {
+        "icon": {
+            "item": "minecraft:gold_ingot"
+        },
+        "title": {
+            "translate": "advancements.madness.event_death.title"
+        },
+        "description": {
+            "translate": "advancements.madness.event_death.desc"
+        }
+    },
+
+    "parent": "madness:root",
+    "criteria": {
+        "place_cloud_sapling": {
+            "trigger": "event_death"
+        }
+    }
+}

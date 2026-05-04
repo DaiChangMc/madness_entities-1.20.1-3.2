@@ -1,0 +1,23 @@
+{
+  "group": "madness.crazy_armor",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "G G",
+    "DRD"
+  ],
+  "key": {
+	"G": {
+		"item": "madness:resistance_boots"
+    },
+	"D": {
+		"item": "madness:upper_diamond_boots"
+    },
+	"R": {
+		"item": "madness:executioner_soul"
+    }
+  },
+  "result": {
+    "item": "madness:crazy_boots",
+    "count": 1
+  }
+}

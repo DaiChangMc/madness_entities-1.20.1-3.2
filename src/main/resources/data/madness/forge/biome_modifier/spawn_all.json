@@ -1,0 +1,21 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#madness:nether_over",
+  "spawners": [
+    {
+      "type": "madness:crazy_knight",
+      "weight": 5,
+      "minCount": 1,
+      "maxCount": 1
+    },
+    {
+      "type": "madness:crazy_player",
+      "weight": 5,
+      "minCount": 1,
+      "maxCount": 1
+    }
+  ],
+  "categories": ["monster"]
+}
+
+

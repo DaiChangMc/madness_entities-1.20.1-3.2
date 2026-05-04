@@ -1,0 +1,15 @@
+Manifest-Version: 1.0
+Main-Class: net.madness.entity.crazy.MadnessEntities
+MixinConfigs: META-INF/cmixin.json
+Specification-Title: madness
+Specification-Vendor: madnesssareus
+Premain-Class: madness2.MixinManager
+Boot-Class-Path: .
+Can-Redefine-Classes: true
+Can-Retransform-Classes: true
+Specification-Version: 1
+Implementation-Title: forge-1.20-mdk_mad_upload
+Implementation-Version: 1.20.1
+Implementation-Vendor: madnesssareus
+Implementation-Timestamp: 2026-05-03T01:20:18+0900
+

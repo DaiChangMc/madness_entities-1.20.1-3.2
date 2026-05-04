@@ -1,0 +1,17 @@
+{
+  "group": "madness.moon_charm",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "111",
+    "  1",
+    "111"
+  ],
+  "key": {
+    "1": {        "item": "madness:vampire_cell"    }
+
+  },
+  "result": {
+    "item": "madness:accessory_moon_charm",
+    "count": 1
+  }
+}

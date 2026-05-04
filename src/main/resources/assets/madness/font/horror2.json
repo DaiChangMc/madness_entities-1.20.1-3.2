@@ -1,0 +1,12 @@
+{
+  "providers": [
+    {
+      "type": "ttf",
+      "file": "madness:unifraktur_cook_bold.ttf",
+      "shift": [0, 0],
+      "size": 16,
+      "ascent": 9,
+      "oversample": 4.0
+    }
+  ]
+}

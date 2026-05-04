@@ -1,0 +1,11 @@
+{
+  "providers": [
+    {
+      "type": "ttf",
+      "file": "madness:playwriteinguides_regular.ttf",
+      "size": 16,
+      "ascent": 9,
+      "oversample": 4.0
+    }
+  ]
+}

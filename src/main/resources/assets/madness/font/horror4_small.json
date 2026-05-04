@@ -1,0 +1,11 @@
+{
+  "providers": [
+    {
+      "type": "ttf",
+      "file": "madness:chiller.ttf",
+      "size": 10,
+      "ascent": 9,
+      "oversample": 4.0
+    }
+  ]
+}

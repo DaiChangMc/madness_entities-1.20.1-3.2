@@ -1,0 +1,7 @@
+{
+  "vertex": "madness:copy",
+  "fragment": "madness:copy",
+  "samplers": [
+    { "name": "DiffuseSampler" }
+  ]
+}

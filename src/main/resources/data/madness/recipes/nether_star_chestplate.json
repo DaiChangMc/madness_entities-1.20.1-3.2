@@ -1,0 +1,18 @@
+{
+  "group": "madness.nether_star_armor",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "G G",
+    "GGG",
+    "GGG"
+  ],
+  "key": {
+	"G": {
+		"item": "minecraft:nether_star"
+    }
+  },
+  "result": {
+    "item": "madness:nether_star_chestplate",
+    "count": 1
+  }
+}

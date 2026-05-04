@@ -1,0 +1,38 @@
+{
+  "parent": "madness:evil_crystal",
+  "criteria": {
+    "ia": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "madness:crazy_sword"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.madness.best_lank.desc"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "madness:crazy_sword"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.madness.best_lank.title"
+    }
+  },
+  "requirements": [
+    [
+      "ia"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

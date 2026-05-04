@@ -1,0 +1,18 @@
+{
+  "group": "madness.void_star",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " 0 ",
+    "010",
+    " 0 "
+  ],
+  "key": {
+    "1": {        "item": "madness:heart_of_wither"    },
+    "0": {        "item": "madness:omega_soul"    }
+
+  },
+  "result": {
+    "item": "madness:accessory_void_star",
+    "count": 1
+  }
+}

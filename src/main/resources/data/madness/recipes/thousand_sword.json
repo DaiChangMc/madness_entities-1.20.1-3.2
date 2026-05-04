@@ -1,0 +1,22 @@
+{
+  "group": "madness.crazy_sword",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "000",
+    "010",
+    "000"
+  ],
+  "key": {
+    "0": {
+        "item": "madness:evil_crystal"
+    },
+    "1": {
+        "item": "madness:resistance_sword"
+    }
+
+  },
+  "result": {
+    "item": "madness:thousand_sword",
+    "count": 1
+  }
+}

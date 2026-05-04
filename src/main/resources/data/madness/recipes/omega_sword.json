@@ -1,0 +1,28 @@
+{
+  "group": "madness.omega_sword",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "020",
+    "   ",
+    "010"
+  ],
+  "key": {
+    "0": {
+        "item": "madness:evil_sword"
+    },
+    "1": {
+        "item": "madness:resistance_sword"
+    },
+    "2": {
+        "item": "madness:thousand_sword"
+    },
+    "3": {
+        "item": "minecraft:air"
+    }
+
+  },
+  "result": {
+    "item": "madness:omega_sword",
+    "count": 1
+  }
+}

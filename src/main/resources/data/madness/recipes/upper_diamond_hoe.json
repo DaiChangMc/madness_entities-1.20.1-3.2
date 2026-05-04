@@ -1,0 +1,22 @@
+{
+  "group": "madness.crazy_hoe",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "00 ",
+    " 1 ",
+    " 1 "
+  ],
+  "key": {
+    "0": {
+        "item": "madness:upper_diamond"
+    },
+    "1": {
+        "item": "minecraft:stick"
+    }
+
+  },
+  "result": {
+    "item": "madness:upper_diamond_hoe",
+    "count": 1
+  }
+}

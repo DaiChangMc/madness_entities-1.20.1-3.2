@@ -1,0 +1,18 @@
+{
+  "group": "madness.armor_upper_diamond",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DDD",
+    "D D",
+    "D D"
+ ],
+  "key": {
+	"D": {
+		"item": "madness:upper_diamond"
+    }
+  },
+  "result": {
+    "item": "madness:upper_diamond_leggings",
+    "count": 1
+  }
+}

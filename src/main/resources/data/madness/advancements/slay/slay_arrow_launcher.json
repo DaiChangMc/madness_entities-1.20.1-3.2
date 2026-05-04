@@ -1,0 +1,24 @@
+{
+"display": {
+"icon": {
+"item": "minecraft:bow"
+},
+"title": {
+"translate": "advancements.madness.slayer_arrow.title"
+},
+"description": {
+"translate": "advancements.madness.slay_arrow.desc"
+}
+},
+"parent": "madness:become_fighter",
+"criteria": {
+"acidcreeper": {
+"trigger": "minecraft:player_killed_entity",
+"conditions": {
+"entity": {
+"type": "madness:arrow_launcher"
+}
+}
+}
+}
+}

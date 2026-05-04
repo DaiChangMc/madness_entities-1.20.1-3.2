@@ -1,0 +1,21 @@
+{
+    "display": {
+        "icon": {
+            "item": "minecraft:apple"
+        },
+        "title": {
+            "translate": "advancements.madness.event_heavy_rain.title"
+        },
+        "description": {
+            "translate": "advancements.madness.event_heavy_rain.desc"
+        },
+        "frame": "challenge"
+    },
+
+    "parent": "madness:root",
+    "criteria": {
+        "place_cloud_sapling": {
+            "trigger": "event_heavy_rain"
+        }
+    }
+}

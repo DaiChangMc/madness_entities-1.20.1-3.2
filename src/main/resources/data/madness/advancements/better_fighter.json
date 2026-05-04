@@ -1,0 +1,90 @@
+{
+  "parent": "madness:become_fighter",
+  "criteria": {
+    "ia": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "madness:upper_diamond_sword"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "ia1": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "madness:upper_diamond_helmet"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "ia2": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "madness:upper_diamond_chestplate"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "ia3": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "madness:upper_diamond_leggings"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "ia4": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "madness:upper_diamond_boots"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.madness.better_fighter.desc"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "minecraft:diamond_sword"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.madness.better_fighter.title"
+    }
+  },
+  "requirements": [
+    [
+      "ia1",
+      "ia2",
+      "ia3",
+      "ia4",
+      "ia"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,6 @@
+{
+	"parent" : "item/handheld",
+	"textures" : {
+		"layer0" : "madness:blocks/crazy_fire_layer_1"
+	}
+}

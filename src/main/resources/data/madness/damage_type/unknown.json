@@ -1,0 +1,10 @@
+{
+  "message_id": "unknown",
+  "scaling": "never",
+  "exhaustion": 0.0,
+  "effects": "hurt",
+  "death_message_type": "default",
+  "bypasses_invulnerability": true,
+  "bypasses_magic": true,
+  "bypasses_armor": true
+}

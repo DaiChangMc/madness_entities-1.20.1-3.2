@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "madness:illager_lair",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 70,
+    "separation": 20,
+    "salt": 1949590596
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "group": "madness.dragon_armor",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "G G",
+    "G G"
+  ],
+  "key": {
+	"G": {
+		"item": "madness:dragon_scale"
+    }
+  },
+  "result": {
+    "item": "madness:dragon_boots",
+    "count": 1
+  }
+}

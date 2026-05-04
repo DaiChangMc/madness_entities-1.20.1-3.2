@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "madness:better_diamond_ore",
+    "madness:upper_diamond_ore"
+  ],
+  "step": "underground_ores"
+}

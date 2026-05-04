@@ -1,0 +1,6 @@
+{
+  "transformExclusions": [
+    "net.madness",
+    "net.optifine.extra"
+  ]
+}

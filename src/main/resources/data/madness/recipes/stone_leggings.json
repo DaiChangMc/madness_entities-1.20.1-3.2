@@ -1,0 +1,18 @@
+{
+  "group": "madness.stone_armor",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "G G",
+    "G G"
+  ],
+  "key": {
+	"G": {
+		"item": "minecraft:cobblestone"
+    }
+  },
+  "result": {
+    "item": "madness:stone_leggings",
+    "count": 1
+  }
+}

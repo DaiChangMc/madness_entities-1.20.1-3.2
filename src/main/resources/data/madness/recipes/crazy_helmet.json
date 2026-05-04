@@ -1,0 +1,23 @@
+{
+  "group": "madness.crazy_armor",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GDG",
+    "DRD"
+  ],
+  "key": {
+	"G": {
+		"item": "madness:resistance_helmet"
+    },
+	"D": {
+		"item": "madness:upper_diamond_helmet"
+    },
+	"R": {
+		"item": "madness:executioner_soul"
+    }
+  },
+  "result": {
+    "item": "madness:crazy_helmet",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "group": "madness.diamond_glove",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "11 ",
+    "111",
+    "111"
+  ],
+  "key": {
+
+    "1": {        "item": "madness:upper_diamond"    }
+
+  },
+  "result": {
+    "item": "madness:accessory_diamond_glove",
+    "count": 1
+  }
+}

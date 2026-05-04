@@ -1,0 +1,18 @@
+{
+  "group": "madness.special_egg",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " 0 ",
+    "010",
+    " 0 "
+  ],
+  "key": {
+    "0": {        "item": "minecraft:diamond"    },
+    "1": {        "item": "madness:executioner_soul"    }
+
+  },
+  "result": {
+    "item": "madness:spawn_egg_herobrine",
+    "count": 1
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "group": "madness.upper_diamond",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "666",
+    "656",
+    "666"
+  ],
+  "key": {
+	"6": {
+		"item": "madness:better_diamond"
+    },
+	"5": {
+		"item": "minecraft:gold_ingot"
+    }
+  },
+  "result": {
+    "item": "madness:upper_diamond",
+    "count": 1
+  }
+}

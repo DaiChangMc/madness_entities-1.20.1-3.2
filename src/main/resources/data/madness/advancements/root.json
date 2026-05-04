@@ -1,0 +1,21 @@
+{
+  "display": {
+    "icon": {
+      "item": "madness:notch_spawn_egg"
+    },
+    "title": {
+      "translate": "advancements.madness.root.title"
+    },
+    "description": {
+      "translate": "advancements.madness.root.desc"
+    },
+    "background": "madness:textures/gui/cheating/background2.png",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "crazy": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

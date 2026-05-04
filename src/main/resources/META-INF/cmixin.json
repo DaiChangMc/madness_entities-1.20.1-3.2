@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.minecraft.madcrazy.mixin",
+  "plugin" : "net.minecraft.madcrazy.mixin.C842535",
+  "refmap": "madness.refmap.json",
+  "compatibilityLevel": "JAVA_8",
+  "priority":"0",
+  "mixins": [
+	"C847646",
+	"C846832",
+	"C846826",
+	"C846735",
+	"C846729"
+	
+  ]
+}

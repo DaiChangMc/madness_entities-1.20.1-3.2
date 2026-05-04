@@ -1,0 +1,12 @@
+{
+  "providers": [
+    {
+      "type": "ttf",
+      "file": "madness:deutsch.ttf",
+      "shift": [0, 0],
+      "ascent": 9,
+      "size": 11,
+      "oversample": 4.0
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "vertex": "madness:blit",
+  "fragment": "madness:blit",
+  "samplers": [
+    { "name": "DiffuseSampler", "file": "swap" }
+  ]
+}

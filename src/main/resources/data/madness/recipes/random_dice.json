@@ -1,0 +1,19 @@
+{
+  "group": "madness.random_dice",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "010",
+    "121",
+    "010"
+  ],
+  "key": {
+    "1": {        "item": "minecraft:coal"    },
+    "2": {        "item": "madness:evil_crystal"    },
+    "0": {        "item": "minecraft:bone_block"    }
+
+  },
+  "result": {
+    "item": "madness:accessory_random_dice",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "group": "madness.exp1006",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "000",
+    "010",
+    "000"
+  ],
+  "key": {
+    "0": {        "item": "madness:circuit_board"    },
+    "1": {        "item": "madness:omega_soul"    }
+
+  },
+  "result": {
+    "item": "madness:spawn_egg_prototype",
+    "count": 1
+  }
+}

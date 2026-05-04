@@ -1,0 +1,6 @@
+{
+    "parent": "madness:block/crazy_fire_floor",
+    "textures": {
+        "fire": "madness:block/crazy_fire_layer_0"
+    }
+}

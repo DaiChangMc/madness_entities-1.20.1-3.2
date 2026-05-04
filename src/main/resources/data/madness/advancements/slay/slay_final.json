@@ -1,0 +1,21 @@
+{
+    "display": {
+        "icon": {
+            "item": "madness:notch_spawn_egg"
+        },
+        "title": {
+            "translate": "advancements.madness.final.title"
+        },
+        "description": {
+            "translate": "advancements.madness.final.desc"
+        },
+        "frame": "challenge"
+    },
+
+    "parent": "madness:slay/slay_mix_launcher",
+    "criteria": {
+        "defeat_final": {
+            "trigger": "defeat_final"
+        }
+    }
+}

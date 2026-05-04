@@ -1,0 +1,18 @@
+{
+  "group": "madness.bloody_letter",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "000",
+    "010",
+    "000"
+  ],
+  "key": {
+    "1": {        "item": "madness:letter"    },
+    "0": {        "item": "madness:evil_crystal"    }
+
+  },
+  "result": {
+    "item": "madness:accessory_bloody_letter",
+    "count": 1
+  }
+}

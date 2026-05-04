@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "normal": {
+      "model": "madness:block/netherite_ore"
+    }
+  }
+}

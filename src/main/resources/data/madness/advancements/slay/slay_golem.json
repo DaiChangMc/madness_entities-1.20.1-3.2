@@ -1,0 +1,28 @@
+{
+"display": {
+"icon": {
+"item": "minecraft:iron_block"
+},
+"title": {
+"translate": "advancements.madness.slayer_golem.title"
+},
+"description": {
+"translate": "advancements.madness.slay_golem.desc"
+},
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+},
+"parent": "madness:slay_mix_launcher",
+"criteria": {
+"acidcreeper": {
+"trigger": "minecraft:player_killed_entity",
+"conditions": {
+"entity": {
+"type": "madness:evil_golem"
+}
+}
+}
+}
+}

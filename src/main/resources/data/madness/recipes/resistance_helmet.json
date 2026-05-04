@@ -1,0 +1,17 @@
+{
+  "group": "madness.armor_resistance",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DDD",
+    "D D"
+ ],
+  "key": {
+	"D": {
+		"item": "madness:resistance"
+    }
+  },
+  "result": {
+    "item": "madness:resistance_helmet",
+    "count": 1
+  }
+}

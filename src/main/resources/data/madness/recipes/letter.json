@@ -1,0 +1,18 @@
+{
+  "group": "madness.letter",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "000",
+    "010",
+    "000"
+  ],
+  "key": {
+    "1": {        "item": "minecraft:coal"    },
+    "0": {        "item": "minecraft:paper"    }
+
+  },
+  "result": {
+    "item": "madness:letter",
+    "count": 1
+  }
+}

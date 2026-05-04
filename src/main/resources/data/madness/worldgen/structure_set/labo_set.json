@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "madness:labo",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 130,
+    "separation": 70,
+    "salt": 938011596
+  }
+}

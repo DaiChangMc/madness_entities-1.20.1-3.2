@@ -1,0 +1,6 @@
+{
+    "parent": "madness:item/upper_diamond_bow",
+    "textures": {
+        "layer0": "madness:item/powerful_bow_pulling_2"
+    }
+}

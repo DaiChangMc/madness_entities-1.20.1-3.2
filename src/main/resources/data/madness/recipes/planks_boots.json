@@ -1,0 +1,17 @@
+{
+  "group": "madness.planks_armor",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "G G",
+    "G G"
+  ],
+  "key": {
+	"G": {
+		"item": "minecraft:oak_planks"
+    }
+  },
+  "result": {
+    "item": "madness:planks_boots",
+    "count": 1
+  }
+}

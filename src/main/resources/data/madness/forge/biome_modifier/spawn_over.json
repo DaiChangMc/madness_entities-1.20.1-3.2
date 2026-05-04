@@ -1,0 +1,14 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#minecraft:is_overworld",
+  "spawners": [
+    {
+      "type": "madness:hornet",
+      "weight": 20,
+      "minCount": 1,
+      "maxCount": 2
+    }
+  ],
+  "categories": ["creature"]
+}
+

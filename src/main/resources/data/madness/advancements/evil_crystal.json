@@ -1,0 +1,38 @@
+{
+  "parent": "madness:resistance",
+  "criteria": {
+    "ia": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "madness:evil_crystal"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.madness.evil_crystal.desc"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "madness:evil_crystal"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.madness.evil_crystal.title"
+    }
+  },
+  "requirements": [
+    [
+      "ia"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

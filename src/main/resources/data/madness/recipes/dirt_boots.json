@@ -1,0 +1,17 @@
+{
+  "group": "madness.dirt_armor",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "G G",
+    "G G"
+  ],
+  "key": {
+	"G": {
+		"item": "minecraft:dirt"
+    }
+  },
+  "result": {
+    "item": "madness:dirt_boots",
+    "count": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "is_bottom=true": {
+      "model": "minecraft:block/bedrock"
+    },
+    "is_bottom=false": {
+      "model": "minecraft:block/air"
+    }
+  }
+}

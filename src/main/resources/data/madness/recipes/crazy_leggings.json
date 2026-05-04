@@ -1,0 +1,24 @@
+{
+  "group": "madness.crazy_armor",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GRG",
+    "G G",
+    "D D"
+  ],
+  "key": {
+	"G": {
+		"item": "madness:resistance_leggings"
+    },
+	"D": {
+		"item": "madness:upper_diamond_leggings"
+    },
+	"R": {
+		"item": "madness:executioner_soul"
+    }
+  },
+  "result": {
+    "item": "madness:crazy_leggings",
+    "count": 1
+  }
+}

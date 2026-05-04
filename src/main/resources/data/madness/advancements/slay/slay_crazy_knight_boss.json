@@ -1,0 +1,24 @@
+{
+"display": {
+"icon": {
+"item": "minecraft:shield"
+},
+"title": {
+"translate": "advancements.madness.slayer_knight_boss.title"
+},
+"description": {
+"translate": "advancements.madness.slay_knight_boss.desc"
+}
+},
+"parent": "madness:slay/slay_crazy_knight",
+"criteria": {
+"acidcreeper": {
+"trigger": "minecraft:player_killed_entity",
+"conditions": {
+"entity": {
+"type": "madness:crazy_knight_boss"
+}
+}
+}
+}
+}

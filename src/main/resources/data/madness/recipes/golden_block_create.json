@@ -1,0 +1,18 @@
+{
+  "group": "madness.golden_block",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "R"
+
+
+  ],
+  "key": {
+	"R": {
+		"item": "madness:golden_block"
+    }
+  },
+  "result": {
+    "item": "minecraft:gold_block",
+    "count": 9
+  }
+}

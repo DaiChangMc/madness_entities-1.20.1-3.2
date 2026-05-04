@@ -1,0 +1,13 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#madness:end_over",
+  "spawners": [
+    {
+      "type": "madness:crazy_enderman",
+      "weight": 8,
+      "minCount": 1,
+      "maxCount": 1
+    }  ],
+  "categories": ["monster"]
+}
+

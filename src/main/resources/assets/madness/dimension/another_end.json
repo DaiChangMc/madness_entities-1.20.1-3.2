@@ -1,0 +1,12 @@
+{
+  "type": "madness:another_end",
+  "generator": {
+    "type": "minecraft:noise",
+    "seed": 220820663,
+    "settings": "minecraft:overworld",
+    "biome_source": {
+      "type": "minecraft:the_end",
+      "seed": 220820663
+    }
+  }
+}

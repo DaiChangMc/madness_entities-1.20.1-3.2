@@ -1,0 +1,25 @@
+{
+  "group": "madness.holy_charm",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {        "item": "madness:accessory_poison_remover"    },
+    "1": {        "item": "madness:accessory_bacteria_detector"    },
+    "2": {        "item": "madness:accessory_feather"    },
+    "3": {        "item": "madness:accessory_capsule"    },
+    "4": {        "item": "madness:accessory_gravity_anchor"    },
+    "5": {        "item": "madness:accessory_revival_eye"    },
+    "6": {        "item": "madness:accessory_elder_tablet"    },
+    "7": {        "item": "madness:accessory_wither_skeleton_heart"    },
+    "8": {        "item": "madness:accessory_diamond_glove"    }
+
+  },
+  "result": {
+    "item": "madness:accessory_holy_charm",
+    "count": 1
+  }
+}

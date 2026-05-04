@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "madness:pyramid",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 130,
+    "separation": 40,
+    "salt": 1038095342
+  }
+}

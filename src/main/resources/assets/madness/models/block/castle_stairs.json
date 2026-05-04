@@ -1,0 +1,8 @@
+{
+    "parent": "block/stairs",
+    "textures": {
+        "bottom": "madness:block/castle_wall",
+        "top": "madness:block/castle_wall",
+        "side": "madness:block/castle_wall"
+    }
+}

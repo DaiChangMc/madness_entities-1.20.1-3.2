@@ -1,0 +1,19 @@
+{
+  "group": "madness.metalic_core",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "121",
+    "232",
+    "121"
+  ],
+  "key": {
+    "1": {        "item": "minecraft:iron_ingot"    },
+    "2": {        "item": "madness:resistance"    },
+    "3": {        "item": "minecraft:iron_block"    }
+
+  },
+  "result": {
+    "item": "madness:accessory_metalic_core",
+    "count": 1
+  }
+}

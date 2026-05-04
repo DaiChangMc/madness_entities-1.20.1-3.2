@@ -1,0 +1,21 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#madness:end",
+  "spawners": [
+    {
+      "type": "madness:crazy_knight",
+      "weight": 1,
+      "minCount": 1,
+      "maxCount": 1
+    },
+    {
+      "type": "madness:crazy_player",
+      "weight": 1,
+      "minCount": 1,
+      "maxCount": 1
+    }
+  ],
+  "categories": ["monster"]
+}
+
+
