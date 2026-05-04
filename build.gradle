@@ -14,16 +14,16 @@ java {
 
 repositories {
     mavenCentral()
-    // 如果是Minecraft模组，可能需要添加以下仓库:
+    // If it's a Minecraft mod, you may need to add the following repositories:
     // maven { url = 'https://maven.minecraftforge.net' }
     // maven { url = 'https://maven.fabricmc.net' }
 }
 
 dependencies {
-    // 在这里添加项目依赖
+    // Add project dependencies here
     // implementation 'org.apache.commons:commons-lang3:3.12.0'
     
-    // 测试依赖
+    // Test dependencies
     testImplementation 'org.junit.jupiter:junit-jupiter:5.9.2'
 }
 
